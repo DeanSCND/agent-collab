@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "tmux": {
+      "command": "npx",
+      "args": ["-y", "tmux-mcp", "--shell-type=fish"]
+    }
+  }
+}

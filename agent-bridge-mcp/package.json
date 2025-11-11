@@ -1,0 +1,31 @@
+{
+  "name": "agent-bridge-mcp",
+  "version": "0.2.0",
+  "description": "MCP server that brokers deterministic conversations between terminal agents running in tmux.",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "bridge-register": "./bin/bridge-register.js",
+    "bridge-reply": "./bin/bridge-reply.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "dev": "tsc -w",
+    "lint": "echo \"TODO: add lint\"",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.2",
+    "uuid": "^11.1.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "@types/uuid": "^10.0.0",
+    "typescript": "^5.3.3"
+  }
+}

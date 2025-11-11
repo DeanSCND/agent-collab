@@ -1,0 +1,13 @@
+{
+  "name": "agent-bridge-broker",
+  "version": "1.0.0",
+  "description": "Local broker service for agent bridge",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}

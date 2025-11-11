@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "agent-bridge": {
+      "command": "node",
+      "args": ["./agent-bridge-mcp/build/index.js"],
+      "env": {
+        "BRIDGE_BROKER_URL": "http://127.0.0.1:5050"
+      }
+    }
+  }
+}
